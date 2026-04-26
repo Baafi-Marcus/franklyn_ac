@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% block title %}Contact Us | Franklyn AC{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>We're Here to Help with Your Cooling Needs</p>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="contact-grid">
+            
+            <!-- Contact Information -->
+            <div>
+                <span class="section-subtitle">Get in Touch</span>
+                <h2>Reach Out Today</h2>
+                <p>Have a question or need emergency service? Contact us via phone, WhatsApp, or the form below.</p>
+                
+                <div style="margin-top: 2rem;">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="ph ph-phone"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+233598001662">+233 59 800 1662</a></p>
+                            <p>24/7 Available for Emergencies</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="ph ph-whatsapp-logo"></i></div>
+                        <div class="contact-info-text">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/233598001662" target="_blank">+233 59 800 1662</a></p>
+                            <p>Quick responses via chat</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="ph ph-map-pin"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Location</h4>
+                            <p>Adenta Off Dodowa Road</p>
+                            <p>Accra, Ghana</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div>
+                <form action="https://formsubmit.co/your-email@example.com" method="POST" class="contact-form">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Website Service Request!">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <h3 style="margin-bottom: 1.5rem;">Send Us a Message</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Required</label>
+                        <select id="service" name="service" class="form-control" required>
+                            <option value="">Select a service...</option>
+                            <option value="Installation">AC Installation</option>
+                            <option value="Repair">AC Repair</option>
+                            <option value="Gas Refilling">Gas Refilling</option>
+                            <option value="Maintenance">Maintenance (AMC)</option>
+                            <option value="Piping">Piping & Setup</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Details</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="Describe the issue or project..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Location Map (Embed) -->
+<section style="padding-top: 0;">
+    <div class="container">
+        <!-- Using a generic Google Maps embed for Adenta -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127021.57962494532!2d-0.24430491039801833!3d5.719602058448202!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9d6289d0d3cd%3A0xc665e895c102a0!2sAdenta%20Municipality%2C%20Ghana!5e0!3m2!1sen!2sus!4v1714080000000!5m2!1sen!2sus" width="100%" height="400" style="border:0; border-radius: 8px; box-shadow: var(--shadow-md);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+{% endblock %}

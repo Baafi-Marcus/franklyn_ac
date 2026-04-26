@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Franklyn Air Conditioning & Refrigeration Services{% endblock %}</title>
+    <meta name="description" content="Professional AC installation, repair, and maintenance services in Adenta, Accra.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='img/apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='img/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='img/favicon-16x16.png') }}">
+    <link rel="manifest" href="{{ url_for('static', filename='img/site.webmanifest') }}">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-contact">
+                <a href="tel:+233598001662"><i class="ph ph-phone"></i> +233 59 800 1662</a>
+                <span><i class="ph ph-map-pin"></i> Adenta Off Dodowa Road, Accra</span>
+            </div>
+            <div class="top-hours">
+                <span><i class="ph ph-clock"></i> 24/7 Service</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="{{ url_for('index') }}" class="logo">
+                <div class="logo-icon">
+                    <img src="{{ url_for('static', filename='img/android-chrome-192x192.png') }}" alt="Franklyn AC Logo"
+                        style="height: 40px; width: auto; object-fit: contain;">
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Franklyn</span>
+                    <span class="brand-sub">AC & Refrigeration</span>
+                </div>
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="{{ url_for('index') }}" class="{{ 'active' if request.path == '/' else '' }}">Home</a></li>
+                <li><a href="{{ url_for('services') }}"
+                        class="{{ 'active' if request.path == '/services' else '' }}">Services</a></li>
+                <li><a href="{{ url_for('about') }}"
+                        class="{{ 'active' if request.path == '/about' else '' }}">About</a></li>
+                <li><a href="{{ url_for('gallery') }}"
+                        class="{{ 'active' if request.path == '/gallery' else '' }}">Projects</a></li>
+                <li><a href="{{ url_for('contact') }}"
+                        class="{{ 'active' if request.path == '/contact' else '' }}">Contact</a></li>
+                <li class="nav-cta"><a href="tel:+233598001662" class="btn btn-primary">Call Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Flash Messages -->
+    <div class="container flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category }}">
+            {{ message }}
+            <button class="close-alert">&times;</button>
+        </div>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Franklyn AC</h3>
+                <p>Providing top-notch air conditioning and refrigeration services in Accra. Trust us for reliable
+                    cooling solutions.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="{{ url_for('index') }}">Home</a></li>
+                    <li><a href="{{ url_for('services') }}">Services</a></li>
+                    <li><a href="{{ url_for('about') }}">About Us</a></li>
+                    <li><a href="{{ url_for('contact') }}">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="ph ph-phone"></i> +233 59 800 1662</li>
+                    <li><i class="ph ph-whatsapp-logo"></i> +233 59 800 1662</li>
+                    <li><i class="ph ph-map-pin"></i> Adenta Off Dodowa Road, Accra</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Franklyn Air Conditioning & Refrigeration Services. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Widget -->
+    <a href="https://wa.me/233598001662" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>

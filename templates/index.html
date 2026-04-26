@@ -1,0 +1,136 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Expert AC & Refrigeration Services in Accra</h1>
+        <p>Stay cool and comfortable with our professional installation, repair, and maintenance services. Serving homes and businesses in Adenta and beyond.</p>
+        <div class="hero-btns">
+            <a href="tel:+233598001662" class="btn btn-primary"><i class="ph ph-phone"></i> Call Now</a>
+            <a href="https://wa.me/233598001662" class="btn btn-whatsapp" target="_blank"><i class="ph ph-whatsapp-logo"></i> WhatsApp Us</a>
+            <a href="{{ url_for('services') }}" class="btn btn-outline" style="color: white; border-color: white;">Our Services</a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us / Overview -->
+<section class="bg-light">
+    <div class="container text-center">
+        <span class="section-subtitle">Why Choose Franklyn AC</span>
+        <h2 class="section-title">Reliable Cooling Solutions</h2>
+        
+        <div class="service-cards">
+            <div class="service-card">
+                <i class="ph ph-wrench service-icon"></i>
+                <h3>Expert Technicians</h3>
+                <p>Our team is highly trained to handle all types of AC and refrigeration systems with precision.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-clock-countdown service-icon"></i>
+                <h3>24/7 Availability</h3>
+                <p>We are available round-the-clock for emergency repairs so you never have to sweat it out.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-seal-check service-icon"></i>
+                <h3>Guaranteed Satisfaction</h3>
+                <p>We use high-quality parts and provide lasting solutions, ensuring your complete satisfaction.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Services Brief -->
+<section>
+    <div class="container text-center">
+        <span class="section-subtitle">What We Do</span>
+        <h2 class="section-title">Our Core Services</h2>
+        
+        <div class="service-cards" style="margin-bottom: 3rem;">
+            <div class="service-card" style="padding: 1.5rem;">
+                <i class="ph ph-wind service-icon" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                <h4>AC Installation</h4>
+                <p style="font-size: 0.875rem; color: var(--clr-text-muted);">Professional setup for all residential and commercial AC units.</p>
+            </div>
+            <div class="service-card" style="padding: 1.5rem;">
+                <i class="ph ph-wrench service-icon" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                <h4>AC Repair</h4>
+                <p style="font-size: 0.875rem; color: var(--clr-text-muted);">Fast diagnostics and repair for broken or leaking systems.</p>
+            </div>
+            <div class="service-card" style="padding: 1.5rem;">
+                <i class="ph ph-thermometer service-icon" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                <h4>Gas Refilling</h4>
+                <p style="font-size: 0.875rem; color: var(--clr-text-muted);">Safe refrigerant top-ups and leak detection.</p>
+            </div>
+            <div class="service-card" style="padding: 1.5rem;">
+                <i class="ph ph-shield-check service-icon" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                <h4>Maintenance (AMC)</h4>
+                <p style="font-size: 0.875rem; color: var(--clr-text-muted);">Regular cleaning and servicing to extend equipment life.</p>
+            </div>
+        </div>
+        <a href="{{ url_for('services') }}" class="btn btn-outline">View All Services in Detail <i class="ph ph-arrow-right"></i></a>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-light">
+    <div class="container text-center">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        
+        <div class="service-cards">
+            <!-- Testimonial 1 -->
+            <div class="service-card" style="text-align: left;">
+                <div style="display: flex; gap: 0.5rem; color: #FFD700; margin-bottom: 1rem;">
+                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                </div>
+                <p style="font-style: italic; color: var(--clr-text-muted);">"Franklyn AC responded to my emergency call at 10 PM. My cold room had broken down, and they had it running again within an hour. Incredible service!"</p>
+                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--clr-primary-light); display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--clr-primary);">K</div>
+                    <div>
+                        <h5 style="margin: 0;">Kwame M.</h5>
+                        <span style="font-size: 0.75rem; color: var(--clr-text-muted);">Restaurant Owner, Adenta</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial 2 -->
+            <div class="service-card" style="text-align: left;">
+                <div style="display: flex; gap: 0.5rem; color: #FFD700; margin-bottom: 1rem;">
+                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                </div>
+                <p style="font-style: italic; color: var(--clr-text-muted);">"Their installation team was very neat and professional. They installed 4 split units in my new home without leaving any mess. Highly recommend!"</p>
+                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--clr-primary-light); display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--clr-primary);">S</div>
+                    <div>
+                        <h5 style="margin: 0;">Sarah O.</h5>
+                        <span style="font-size: 0.75rem; color: var(--clr-text-muted);">Homeowner, East Legon</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial 3 -->
+            <div class="service-card" style="text-align: left;">
+                <div style="display: flex; gap: 0.5rem; color: #FFD700; margin-bottom: 1rem;">
+                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                </div>
+                <p style="font-style: italic; color: var(--clr-text-muted);">"I signed up for their Annual Maintenance Contract for our office. Since then, we haven't had a single AC breakdown. Very reliable team."</p>
+                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--clr-primary-light); display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--clr-primary);">D</div>
+                    <div>
+                        <h5 style="margin: 0;">Daniel A.</h5>
+                        <span style="font-size: 0.75rem; color: var(--clr-text-muted);">Office Manager, Accra</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Need Immediate Assistance?</h2>
+        <p style="margin-bottom: 2rem; font-size: 1.125rem;">Our expert technicians are ready to help you with your AC or refrigeration issues right now.</p>
+        <a href="tel:+233598001662" class="btn btn-outline" style="color: white; border-color: white; font-size: 1.125rem; padding: 1rem 2rem;"><i class="ph ph-phone"></i> +233 59 800 1662</a>
+    </div>
+</section>
+{% endblock %}

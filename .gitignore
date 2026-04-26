@@ -1,0 +1,18 @@
+# Python/Flask
+venv/
+env/
+__pycache__/
+*.pyc
+instance/
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db

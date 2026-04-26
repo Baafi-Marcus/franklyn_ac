@@ -1,0 +1,128 @@
+{% extends 'base.html' %}
+{% block title %}Services | Franklyn AC{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Comprehensive Air Conditioning & Refrigeration Solutions</p>
+    </div>
+</section>
+
+<!-- Services Detail -->
+<section>
+    <div class="container">
+        <div class="service-cards" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+            
+            <div class="service-card" style="text-align: left; display: flex; gap: 2rem; align-items: flex-start;">
+                <div style="flex-shrink: 0; background: var(--clr-primary-light); padding: 1.5rem; border-radius: 50%;">
+                    <i class="ph ph-wind service-icon" style="margin: 0;"></i>
+                </div>
+                <div style="width: 100%;">
+                    <h3>AC Installation</h3>
+                    <p><strong>Description:</strong> We provide professional installation of all types of air conditioning units, including split systems, window units, and centralized AC systems for both residential and commercial properties.</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Benefits:</strong></p>
+                    <ul style="margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Optimal cooling performance with proper sizing and placement.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Safe, secure mounting and correct electrical wiring.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Energy efficiency consultation to lower your electricity bills.</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;"><i class="ph ph-calendar-plus"></i> Book Installation</a>
+                </div>
+            </div>
+
+            <div class="service-card" style="text-align: left; display: flex; gap: 2rem; align-items: flex-start;">
+                <div style="flex-shrink: 0; background: var(--clr-primary-light); padding: 1.5rem; border-radius: 50%;">
+                    <i class="ph ph-wrench service-icon" style="margin: 0;"></i>
+                </div>
+                <div style="width: 100%;">
+                    <h3>AC Repair</h3>
+                    <p><strong>Description:</strong> Is your AC not cooling properly, leaking water, or making strange noises? Our expert technicians can diagnose and fix any brand or model promptly to restore your comfort.</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Benefits:</strong></p>
+                    <ul style="margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Quick diagnostics and accurate problem resolution.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Genuine compressor replacements and thermostat repairs.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Prevents further damage to your cooling systems.</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;"><i class="ph ph-calendar-plus"></i> Request Repair</a>
+                </div>
+            </div>
+
+            <div class="service-card" style="text-align: left; display: flex; gap: 2rem; align-items: flex-start;">
+                <div style="flex-shrink: 0; background: var(--clr-primary-light); padding: 1.5rem; border-radius: 50%;">
+                    <i class="ph ph-thermometer service-icon" style="margin: 0;"></i>
+                </div>
+                <div style="width: 100%;">
+                    <h3>Gas Refilling</h3>
+                    <p><strong>Description:</strong> Low refrigerant levels drastically reduce your AC's cooling performance and increase energy bills. We provide safe, accurate gas refilling and leak detection services.</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Benefits:</strong></p>
+                    <ul style="margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Restores icy-cold air to your space instantly.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Eco-friendly refrigerants that are safe for the environment.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Includes system pressure checks to prevent future leaks.</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;"><i class="ph ph-calendar-plus"></i> Book Gas Refill</a>
+                </div>
+            </div>
+
+            <div class="service-card" style="text-align: left; display: flex; gap: 2rem; align-items: flex-start;">
+                <div style="flex-shrink: 0; background: var(--clr-primary-light); padding: 1.5rem; border-radius: 50%;">
+                    <i class="ph ph-shield-check service-icon" style="margin: 0;"></i>
+                </div>
+                <div style="width: 100%;">
+                    <h3>Maintenance (AMC)</h3>
+                    <p><strong>Description:</strong> Regular maintenance extends the lifespan of your equipment and prevents costly breakdowns. We offer Annual Maintenance Contracts (AMC) customized for homes and offices.</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Benefits:</strong></p>
+                    <ul style="margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Deep cleaning of filters and coils for better air quality.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Comprehensive electrical and hardware inspections.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Priority emergency service and discounted rates for AMC holders.</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;"><i class="ph ph-calendar-plus"></i> Discuss Maintenance Plan</a>
+                </div>
+            </div>
+
+            <div class="service-card" style="text-align: left; display: flex; gap: 2rem; align-items: flex-start;">
+                <div style="flex-shrink: 0; background: var(--clr-primary-light); padding: 1.5rem; border-radius: 50%;">
+                    <i class="ph ph-pipe service-icon" style="margin: 0;"></i>
+                </div>
+                <div style="width: 100%;">
+                    <h3>Piping & Setup</h3>
+                    <p><strong>Description:</strong> We handle complex piping and setups for new buildings, renovations, or customized cooling requirements, ensuring clean and highly efficient HVAC installations.</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Benefits:</strong></p>
+                    <ul style="margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Professional copper piping layout that avoids structural damage.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Effective drainage solutions to prevent indoor water leakage.</li>
+                        <li><i class="ph ph-check-circle" style="color: var(--clr-success); margin-right: 0.5rem;"></i> Clean, concealed wiring setups for a premium aesthetic finish.</li>
+                    </ul>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;"><i class="ph ph-calendar-plus"></i> Request Piping Setup</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to Book a Service?</h2>
+        <p style="margin-bottom: 2rem; font-size: 1.125rem;">Contact us today via WhatsApp or give us a call.</p>
+        <div class="hero-btns">
+            <a href="tel:+233598001662" class="btn btn-outline" style="color: white; border-color: white;"><i class="ph ph-phone"></i> +233 59 800 1662</a>
+            <a href="https://wa.me/233598001662" class="btn btn-whatsapp" target="_blank"><i class="ph ph-whatsapp-logo"></i> WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<style>
+@media (max-width: 600px) {
+    .service-card {
+        flex-direction: column;
+        align-items: center !important;
+        text-align: center !important;
+    }
+}
+</style>
+{% endblock %}

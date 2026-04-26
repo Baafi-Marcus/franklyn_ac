@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title %}About Us | Franklyn AC{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>About Franklyn AC</h1>
+        <p>Your Trusted Cooling Partner in Accra</p>
+    </div>
+</section>
+
+<!-- About Content -->
+<section>
+    <div class="container">
+        <div class="contact-grid" style="align-items: flex-start;">
+            
+            <!-- Left Column: Background & Expertise -->
+            <div>
+                <span class="section-subtitle">Discover Franklyn AC</span>
+                
+                <h2 style="margin-top: 1rem; margin-bottom: 0.5rem;">Company Background</h2>
+                <p>Based in Adenta, Accra, Franklyn Air Conditioning & Refrigeration Services was founded to address the growing need for reliable cooling solutions in the region. From humble beginnings, we have grown into a trusted partner for homeowners, offices, restaurants, and cold storage operators across the city. We believe that comfort should never be compromised, and our deep roots in the community drive us to provide exceptional service every day.</p>
+                
+                <h2 style="margin-top: 2.5rem; margin-bottom: 0.5rem;">Experience & Expertise</h2>
+                <p>With years of hands-on experience in the HVAC and refrigeration industry, our dedicated team of professionals has seen it all. We possess the technical expertise required to handle everything from minor residential split AC repairs to complex commercial refrigeration installations.</p>
+                
+                <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-check-circle" style="color: var(--clr-primary); font-size: 1.5rem;"></i>
+                        <span><strong>Certified Technicians:</strong> Highly trained staff familiar with all major AC brands.</span>
+                    </li>
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-check-circle" style="color: var(--clr-primary); font-size: 1.5rem;"></i>
+                        <span><strong>Commercial & Residential:</strong> Expertise spanning diverse environments.</span>
+                    </li>
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-check-circle" style="color: var(--clr-primary); font-size: 1.5rem;"></i>
+                        <span><strong>24/7 Troubleshooting:</strong> Rapid diagnostics and emergency problem solving.</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Right Column: Mission & Values -->
+            <div style="background-color: var(--clr-light-grey); padding: 3rem; border-radius: 8px;">
+                <div style="text-align: center;">
+                    <i class="ph ph-target" style="font-size: 5rem; color: var(--clr-primary); margin-bottom: 1rem;"></i>
+                </div>
+                
+                <h2 style="margin-bottom: 1rem; text-align: center;">Mission & Values</h2>
+                
+                <h4 style="color: var(--clr-primary-dark); margin-top: 1.5rem;">Our Mission</h4>
+                <p style="font-style: italic; color: var(--clr-text-muted);">"To provide exceptional, energy-efficient cooling and refrigeration solutions that enhance the quality of life and business operations for our clients across Accra."</p>
+                
+                <h4 style="color: var(--clr-primary-dark); margin-top: 1.5rem;">Our Core Values</h4>
+                <ul style="padding-left: 1.5rem; margin-bottom: 2rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Reliability:</strong> We show up on time and get the job done right.</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Transparency:</strong> Fair pricing with no hidden costs or surprises.</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Quality:</strong> Using only top-grade parts for lasting repairs.</li>
+                </ul>
+                
+                <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--clr-border); text-align: center;">
+                    <h3>Contact Us Today</h3>
+                    <p>Let us handle your cooling needs.</p>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary">Get in Touch</a>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+{% endblock %}
